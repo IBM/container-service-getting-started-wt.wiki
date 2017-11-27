@@ -4,14 +4,10 @@ dwc015
 
 Self-paced
 x hours
-Badge 
 Free
-Badge: TBD   [We'll give a badge provided the course has at least 3 hours of student work that is worthy to add to one's resume.]
+Badge: TBD  
 ------------------------------------------------------------
-Link to the labs: https://github.com/colemanjackson/container-service-getting-started-wt/tree/dwworks-additions
-Not sure what this is for. Do we need something from this site for the course?
-https://github.com/IBM/container-service-getting-started-wt
------------------------------------------------------------
+
 Course building process
 Create labs in GitHub.
 Complete draft of course outline.
@@ -27,21 +23,24 @@ A container is a standard way to package an app and all its dependencies, so tha
 
 Kubernetes provides a way to orchestrate multiple containers at once. In Kubernetes, containers are run in related groupings called pods. Pods are generally grouped by namespace and can work as either independent microservices or interconnected groups of services working together as microservices in a Service Oriented Architecture. This course will walk through building out a highly available, scalable application. Each lab will successively build on the lab before it, and when it is finished, a user will understand how to set up, deploy, and manage a kubernetes cluster with a service-oriented web application running.
 
-Objectives
+**Objectives:**
+
 After you complete this course, you will understand or know how to:
-Infer the difference between monolithic and service oriented architecture
-Set up and configure a Highly Available, Scalable Kubernetes Cluster
-Deploy a microservice to a kubernetes cluster
-Configure a highly available cluster
+1. Infer the difference between monolithic and service oriented architecture
+2. Set up and configure a Highly Available, Scalable Kubernetes Cluster
+3. Deploy a microservice to a kubernetes cluster
+4. Configure a highly available cluster
 
-Prerequisites
+**Prerequisites**
+
 Prerequisite skills:
-Must understand the basics of containers, such as Docker containers
-If you're new to containers, be sure to take the intro to Docker containers course (title and link TBD). 
+1. Must understand the basics of containers, such as Docker containers
+2. If you're new to containers, be sure to take the intro to Docker containers course (title and link TBD). 
 
-Prerequisite software accounts: 
-IBM Bluemix account
-Plugins for the IBM Containers Service (will get in Module 1)
+**Prerequisite software accounts: **
+
+1. IBM Bluemix account
+2. Plugins for the IBM Containers Service (will get in Module 1)
 
 Lab 0: Installing prerequisite CLIs
 https://github.com/colemanjackson/container-service-getting-started-wt/tree/dwworks-additions/Lab%200
