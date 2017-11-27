@@ -36,7 +36,7 @@ Prerequisite skills:
 1. Must understand the basics of containers, such as Docker containers
 2. If you're new to containers, be sure to take the intro to Docker containers course (title and link TBD). 
 
-**Prerequisite software accounts: **
+**Prerequisite software accounts:**
 
 1. IBM Bluemix account
 2. Plugins for the IBM Containers Service (will get in Module 1)
@@ -91,8 +91,8 @@ https://github.com/colemanjackson/container-service-getting-started-wt/tree/dwwo
 
 Lab solution video: 
 
-1 - 2 Checkpoint question (T/F, multiple/single choice)
-What is a Replica Set?
+1 - 2 Checkpoint question (T/F, multiple/single choice):
+1. What is a Replica Set?
 [need 4 choices to select from]
 
 Module 3: Integrating Bluemix and Watson services into a Kubernetes application
@@ -103,7 +103,6 @@ Lab intro video: [can combine with conceptual video]
 
 Lab 3: Deploy an application with Bluemix services
 https://github.com/colemanjackson/container-service-getting-started-wt/tree/dwworks-additions/Lab%203
-[this description still correct?]
 1: Working with the Containers Dashboard to start an image application
 2: IBM Bluemix Containers Service CLI
 3: Using a bluemix service as a kubernetes service
@@ -167,12 +166,12 @@ Lab 7 solution video:
 
 2 Checkpoint questions
 
-Module 8: Microservices in an orchestrated world
+Module 8: Microservices in an orchestrated world:
 Conceptual video: 
 
 Lab 8 intro video: 
 
-Lab 8: Manage microservices and service oriented architecture
+Lab 8: Manage microservices and service oriented architecture:
 https://github.com/colemanjackson/container-service-getting-started-wt/tree/dwworks-additions/Lab%208
 
 Lab 8 solution video:
@@ -185,18 +184,9 @@ Final quiz: need 20 questions
 TODO: Confer with Kristen/Kristen's quiz: https://bluemix-quizzes.mybluemix.net/containers/cluster_tutorial/quiz.php 
 [need to turn this into DWorks format, but the questions are good]
 
-Add questions to this boxnote: https://ibm.ent.box.com/notes/205461574860
-[don't add questions about the paid features]
---------------------------------------------------------------------
-Wrap up
+Add questions to this wiki. 
 
-Course summary 
-You should now know how to....
-infer the difference between monolithic and service oriented architecture
-Set up and configure a Highly Available, Scalable Kubernetes Cluster
-Deploy a microservice to a kubernetes cluster
-Integrate Watson and Bluemix services into your kubernetes cluster
-Configure a highly available cluster
+
 
 Next steps
 Courses on Microservice Design
