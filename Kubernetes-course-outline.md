@@ -6,7 +6,6 @@ Self-paced
 x hours
 Free
 Badge: TBD  
-------------------------------------------------------------
 
 Course building process
 Create labs in GitHub.
